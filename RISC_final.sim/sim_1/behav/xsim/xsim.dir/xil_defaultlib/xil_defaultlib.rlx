@@ -1,0 +1,18 @@
+0.7
+2020.2
+May 22 2025
+00:13:55
+C:/Users/ASUS/RISC_final/RISC_final.sim/sim_1/behav/xsim/glbl.v,1741209010,verilog,,,,glbl,,,,,,,,
+C:/Users/ASUS/RISC_final/RISC_final.srcs/sim_1/new/alu_tb.v,1783751093,verilog,,,,alu_tb,,,../../../../../../../Xilinx/2025.1/Vivado/data/rsb/busdef,,,,,
+C:/Users/ASUS/RISC_final/RISC_final.srcs/sim_1/new/control_unit_tb.v,1783752337,verilog,,,,control_unit_tb,,,../../../../../../../Xilinx/2025.1/Vivado/data/rsb/busdef,,,,,
+C:/Users/ASUS/RISC_final/RISC_final.srcs/sim_1/new/data_memory_tb.v,1783752141,verilog,,,,data_memory_tb,,,../../../../../../../Xilinx/2025.1/Vivado/data/rsb/busdef,,,,,
+C:/Users/ASUS/RISC_final/RISC_final.srcs/sim_1/new/processor_tb.v,1783754021,verilog,,,,processor_tb,,,../../../../../../../Xilinx/2025.1/Vivado/data/rsb/busdef,,,,,
+C:/Users/ASUS/RISC_final/RISC_final.srcs/sim_1/new/program_counter_tb.v,1783751711,verilog,,,,program_counter_tb,,,../../../../../../../Xilinx/2025.1/Vivado/data/rsb/busdef,,,,,
+C:/Users/ASUS/RISC_final/RISC_final.srcs/sim_1/new/register_file_tb.v,1783751523,verilog,,,,register_file_tb,,,../../../../../../../Xilinx/2025.1/Vivado/data/rsb/busdef,,,,,
+C:/Users/ASUS/RISC_final/RISC_final.srcs/sources_1/new/alu.v,1783751031,verilog,,C:/Users/ASUS/RISC_final/RISC_final.srcs/sources_1/new/control_unit.v,,alu,,,../../../../../../../Xilinx/2025.1/Vivado/data/rsb/busdef,,,,,
+C:/Users/ASUS/RISC_final/RISC_final.srcs/sources_1/new/control_unit.v,1783752290,verilog,,C:/Users/ASUS/RISC_final/RISC_final.srcs/sources_1/new/data_memory.v,,control_unit,,,../../../../../../../Xilinx/2025.1/Vivado/data/rsb/busdef,,,,,
+C:/Users/ASUS/RISC_final/RISC_final.srcs/sources_1/new/data_memory.v,1783752093,verilog,,C:/Users/ASUS/RISC_final/RISC_final.srcs/sources_1/new/instruction_memory.v,,data_memory,,,../../../../../../../Xilinx/2025.1/Vivado/data/rsb/busdef,,,,,
+C:/Users/ASUS/RISC_final/RISC_final.srcs/sources_1/new/instruction_memory.v,1783752915,verilog,,C:/Users/ASUS/RISC_final/RISC_final.srcs/sources_1/new/processor_top.v,,instruction_memory,,,../../../../../../../Xilinx/2025.1/Vivado/data/rsb/busdef,,,,,
+C:/Users/ASUS/RISC_final/RISC_final.srcs/sources_1/new/processor_top.v,1783752476,verilog,,C:/Users/ASUS/RISC_final/RISC_final.srcs/sources_1/new/program_counter.v,,processor_top,,,../../../../../../../Xilinx/2025.1/Vivado/data/rsb/busdef,,,,,
+C:/Users/ASUS/RISC_final/RISC_final.srcs/sources_1/new/program_counter.v,1783752873,verilog,,C:/Users/ASUS/RISC_final/RISC_final.srcs/sources_1/new/register_file.v,,program_counter,,,../../../../../../../Xilinx/2025.1/Vivado/data/rsb/busdef,,,,,
+C:/Users/ASUS/RISC_final/RISC_final.srcs/sources_1/new/register_file.v,1783751469,verilog,,C:/Users/ASUS/RISC_final/RISC_final.srcs/sim_1/new/processor_tb.v,,register_file,,,../../../../../../../Xilinx/2025.1/Vivado/data/rsb/busdef,,,,,
